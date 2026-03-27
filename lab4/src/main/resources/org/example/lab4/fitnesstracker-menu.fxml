@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.lab4.UI.FitnessTrackerMenuController">
+   <children>
+      <Label layoutX="216.0" layoutY="29.0" text="Fitness Tracker" textFill="#15772c">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Button fx:id="workout_button" layoutX="263.0" layoutY="102.0" mnemonicParsing="false" onAction="#switchToWorkoutScene" text="WORKOUT" />
+      <Button fx:id="training_session_button" layoutX="240.0" layoutY="153.0" mnemonicParsing="false" onAction="#switchToTrainSessionScene" text="TRAINING SESSION" />
+      <Button fx:id="training_goal_button" layoutX="248.0" layoutY="200.0" mnemonicParsing="false" onAction="#switchToGoalScene" text="TRAINING GOAL" />
+      <Button fx:id="progress_button" layoutX="263.0" layoutY="250.0" mnemonicParsing="false" onAction="#switchToProgressScene" text="PROGRESS" />
+      <Label fx:id="information_login_text_field" layoutX="286.0" layoutY="322.0" textFill="#05ff0d" />
+      <Label layoutX="21.0" layoutY="369.0" text="Author - Michał Kapica 281194" />
+   </children>
+</AnchorPane>

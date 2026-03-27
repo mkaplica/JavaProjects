@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.lab4.UI.FitnessTrackerProgressController">
+   <children>
+      <Label layoutX="255.0" layoutY="14.0" text="Progress ">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      <LineChart fx:id="progress_chart" layoutX="163.0" layoutY="54.0" prefHeight="292.0" prefWidth="421.0">
+        <xAxis>
+          <NumberAxis side="BOTTOM" fx:id="x_axis" />
+        </xAxis>
+        <yAxis>
+          <NumberAxis fx:id="y_axis" side="LEFT" />
+        </yAxis>
+      </LineChart>
+      <Button fx:id="menu_button" layoutX="478.0" layoutY="363.0" mnemonicParsing="false" onAction="#switchToMenuScene" text="Go back to menu" />
+      <ChoiceBox fx:id="exercise_choice_box" layoutX="36.0" layoutY="71.0" prefHeight="25.0" prefWidth="118.0" />
+      <Label layoutX="57.0" layoutY="54.0" text="Select exercise" />
+      <DatePicker fx:id="start_date_picker" layoutX="29.0" layoutY="121.0" prefHeight="25.0" prefWidth="132.0" promptText="start date" />
+      <DatePicker fx:id="end_date_picker" layoutX="29.0" layoutY="154.0" prefHeight="25.0" prefWidth="132.0" promptText="end date" />
+      <Label layoutX="63.0" layoutY="104.0" text="Select dates" />
+      <Label fx:id="error" layoutX="58.0" layoutY="191.0" textFill="RED" />
+   </children>
+</AnchorPane>

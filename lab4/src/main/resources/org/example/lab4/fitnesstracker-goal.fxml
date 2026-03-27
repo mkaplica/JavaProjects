@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.lab4.UI.FitnessTrackerGoalController">
+   <children>
+      <Label layoutX="222.0" layoutY="23.0" text="Training goals">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <TableView fx:id="goals_table" layoutX="54.0" layoutY="82.0" prefHeight="277.0" prefWidth="246.0">
+        <columns>
+          <TableColumn fx:id="goal_column" prefWidth="122.80005645751953" text="Goal" />
+            <TableColumn fx:id="goal_deadline_column" prefWidth="122.79998779296875" text="Goal deadline" />
+        </columns>
+      </TableView>
+      <Button fx:id="back_to_menu_button" layoutX="483.0" layoutY="360.0" mnemonicParsing="false" onAction="#switchBackToMenuScene" text="Go back to menu" />
+      <Button fx:id="add_button" layoutX="379.0" layoutY="82.0" mnemonicParsing="false" onAction="#addingTrainingGoal" text="Add training goal" />
+      <TextField fx:id="goal_text_field" layoutX="357.0" layoutY="147.0" promptText="goal" />
+      <Button fx:id="remove_button" layoutX="403.0" layoutY="214.0" mnemonicParsing="false" onAction="#removeGoals" text="Remove" />
+      <DatePicker fx:id="date_picker" layoutX="345.0" layoutY="180.0" promptText="goal deadline" />
+      <Button fx:id="update_progress_button" layoutX="380.0" layoutY="253.0" mnemonicParsing="false" onAction="#addingUpdateProgress" text="Update progress" />
+      <TextField fx:id="value_text_field" layoutX="358.0" layoutY="289.0" promptText="value" />
+      <DatePicker fx:id="progress_date_picker" layoutX="345.0" layoutY="322.0" promptText="date" />
+      <ChoiceBox fx:id="exercise_choice_box" layoutX="357.0" layoutY="115.0" prefWidth="150.0" />
+      <Label fx:id="error" layoutX="248.0" layoutY="364.0" textFill="RED" />
+   </children>
+</AnchorPane>

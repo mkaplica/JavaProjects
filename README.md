@@ -1,5 +1,5 @@
 # JavaProjects
-Projekty z przedmiotu Języki Programowania - III semestr
+Projekty z przedmiotu Języki Programowania - ITE SEM 3
 
 ## 📋 Spis treści
 - [Lab 2 - Przypisywanie uczestników konferencji](#lab2---przypisywanie-uczestników-konferencji)
